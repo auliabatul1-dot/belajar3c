@@ -1,0 +1,10 @@
+git config --global user.name "Nama Anda"
+git config --global user.email "email@anda.com"
+buat folder baru dan masuk ke folder tersebut (cd)
+git init
+buat file baru 
+git add .
+git commit -m "pesan commit"
+buat ripository baru di github
+git remote add origin ((url_repository)) -> butuh authorization
+git push  -u origin main
